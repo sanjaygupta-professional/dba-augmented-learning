@@ -1,0 +1,27 @@
+{
+  "name": "dba-augmented-learning",
+  "version": "1.0.0",
+  "description": "Content transformation pipeline for DBA lecture materials",
+  "type": "module",
+  "scripts": {
+    "process": "tsx src/cli.ts process",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.74.0",
+    "commander": "^14.0.3",
+    "dotenv": "^17.3.1",
+    "pdf-parse": "^2.4.5",
+    "youtube-transcript": "^1.2.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/pdf-parse": "^1.1.5",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}

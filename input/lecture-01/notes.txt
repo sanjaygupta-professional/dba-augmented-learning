@@ -1,0 +1,84 @@
+
+Learn
+Live
+Discussions
+sanjay gupta
+
+Navigate
+
+Q&A
+Course Outline - Gen. AI Pre Trained Models
+Gen AI Pre Trained Models
+
+
+ 
+
+Session Link - https://upgrad.zoom.us/meeting/register/qnORhV7MTOWMRbsalihnCA
+
+Session Calendar - https://ueducation-my.sharepoint.com/:x:/r/personal/ggugenai_operations_upgrad_com/_layouts/15/Doc.aspx?sourcedoc=%7BADD1A835-2D9B-4B35-932D-61A3A688698C%7D&file=GGU%20DBA%20Gen%20AI%20_%20Cohort%208%20-%20Slot%201.xlsx&action=default&mobileredirect=true
+
+Course Description:
+
+This course offers a comprehensive exploration of key concepts in Gen AI. Participants will explore the foundational principles of Gen AI and the technical building blocks of Gen AI. Emphasis is placed on understanding the strategic value and practical implementation of these models to solve real-life business problems.
+Learners gain a robust foundation in these Gen AI concepts, empowering them to apply these methods across various domains. Through hands-on labs and case studies, participants will gain proficiency in applying these tools to solve real-world problems. 
+
+Prerequisites: 
+
+Foundations of Machine Learning and AI and Deep Learning & its Variants
+
+Course Objectives:
+
+The primary objective of this course is to empower senior executives with a deep understanding of Generative AI (Gen AI) pre-trained models concepts, tools, and techniques, enabling them to drive data-driven decision-making and strategic initiatives within their organizations. Through a combination of theoretical knowledge and practical application, participants will learn to leverage Gen AI to solve complex business problems, enhance operational efficiency, and create competitive advantages.
+
+By the end of this course, the learners will:
+
+Explain the origins of Generative AI and how it evolved. Explore advanced deep learning techniques underpinning GenAI, such as attention mechanisms, transformers, and encoder-decoder variants. Analyze how GenAI reshaped the landscape of AI through size, scaling, and emergent properties. Gain insights into the diverse range of emerging applications for GenAI across industry verticals (e.g., media, advertising, insurance, healthcare) and horizontals (e.g.,  marketing, customer support, enterprise knowledge management).  
+Enumerate and explain the core concepts of GenAI, such as its generative nature, pre-trained paradigm, and large language models (LLMs). Delve deep into the foundational components of  GenAI, including embeddings, autoencoders, and vector databases. Differentiate between open source and proprietary GenAI models, and learn about orchestration tools such as LangcChain. Understand how to connect LLMs with the broader technological landscape through plugins.  
+Develop proficiency in interacting with existing GenAI models, through prompt engineering techniques. Comprehend how sophisticated industry-specific GenAI applications are built using techniques like Retrieval Augmented Generation (RAG), RLHF, and parameter fine-tuning on top of existing LLMs. Explain the architecture of GenAI applications, using LLMs as software primitives, data pipelines as supply chains for GenAI, and LLMOps.  
+Recognize and address challenges in deploying GenAI, including ethical concerns related to bias and hallucinations, copyright, and privacy considerations, as well as navigating liability, accountability, and regulatory compliance. Identify potential attack vectors specific to GenAI, understand the risks of prompt poisoning, and be aware of training data attacks.  
+In-Class Hands-on Session Included: Yes, in Lab Classes (3 sessions)
+
+Course Outcomes:
+
+After completion of the course, learners will be able to:
+
+CO1: Grasp and articulate the Generative AI concepts and Large Language Models
+CO2: Understand the technical building blocks of Gen AI 
+CO3: Aware of the practical issues in using Gen AI and deploying them to solve real world problems
+
+Blogs/Articles/Books:
+
+https://www.deeplearningbook.org/ (Deep Learning Book by Ian Goodfellow & Yoshua Bengio & Aaron Courville)
+https://neptune.ai/blog/word-embeddings-guide (Word Embeddings with Word2Vec)
+https://www.cmu.edu/intelligentbusiness/expertise/genai-principles.pdf (Principles of Generative AI - A Technical Introduction)
+https://www.databricks.com/sites/default/files/2024-04/Databricks-Big-Book-Of-GenAI-FINAL.pdf  (Big book of Gen AI)
+https://arxiv.org/abs/2311.05232  (A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions)  
+ 
+
+Session Plan
+
+
+
+Session	Topic	Session Type
+1	Beyond the Hype: Demystifying Generative AI's Promise and Peril	Lecture
+2	Breaking the Sequence: How Transformers Unlocked Modern AI	Lecture
+3	Teaching Giants: Shaping LLMs with Fine-Tuning and Human Feedback	Lecture
+4	Keeping AI Honest: Measuning Performance	Lecture
+5	The Corporate Crystal Ball: Unleashing Your Company's Knowledge with RAG	Lecture
+6	Lab Session-1: LLMs and Prompt engineering	Lab
+7	Generative Visual AI: Diffusion models & Multimodality	Lecture
+8	The intelligence Frontier: Reasoning, Efficiency & Global Reach	Lecture
+9	Lab Session-2: Knowlege discovery using LLM and RAG	
+Lab
+
+10	From Tools to Teammates: Creating Autonomous AI Agents	Lecture
+11	Future Trends and Long-Term AI Landscape	Lecture
+12	From Lab to Live:  Implementing AI projects successfully	Lecture
+13	Lab Session-3: Dissecting a real-world GenAI application	Lab
+14	Final assignment oral presentations	Presentation
+15	Final assignment oral presentations	Presentation
+ 
+
+Report an error
+Finish Session
+Course Outline - Gen. AI Pre Trained Models
